@@ -54,7 +54,7 @@ A full online grocery store built with **PHP, MySQL and Bootstrap**: customers c
 1. Install [XAMPP](https://www.apachefriends.org/) and start **Apache** and **MySQL**.
 2. Copy this folder into `xampp/htdocs/`.
 3. In phpMyAdmin, create a database called `Mystore`.
-4. Open `http://localhost/csse_commerce/` in your browser.
+4. Open `http://localhost/grocery-store-php/` in your browser.
 
 The database connection settings are in `includes/connect.php`.
 

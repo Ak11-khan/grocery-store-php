@@ -9,6 +9,19 @@ A full online grocery store built with **PHP, MySQL and Bootstrap**: customers c
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+## 📸 Screenshots
+
+**Home page**
+![Home page with products](images/screenshots/home.png)
+
+**Shopping cart**
+![Shopping cart](images/screenshots/cart.png)
+
+**Admin panel: all products**
+![Admin panel product list](images/screenshots/admin-products.png)
+
+*Screenshots use the sample data from `database/mystore.sql`.*
+
 ## ✨ Features
 
 **For customers**
@@ -53,12 +66,12 @@ A full online grocery store built with **PHP, MySQL and Bootstrap**: customers c
 
 1. Install [XAMPP](https://www.apachefriends.org/) and start **Apache** and **MySQL**.
 2. Copy this folder into `xampp/htdocs/`.
-3. In phpMyAdmin, create a database called `Mystore`.
+3. In phpMyAdmin, click **Import** and choose `database/mystore.sql`. It creates the `Mystore` database with all tables and sample products.
 4. Open `http://localhost/grocery-store-php/` in your browser.
 
-The database connection settings are in `includes/connect.php`.
+Demo customer login: **demo_user** / **demo123**
 
-> Note: the database tables are not included in this repository yet.
+The database connection settings are in `includes/connect.php`.
 
 ## 👩‍💻 Author
 

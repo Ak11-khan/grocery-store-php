@@ -4,6 +4,8 @@ A full online grocery store built with **PHP, MySQL and Bootstrap**: customers c
 
 > 📚 **Learning project (2023).** I built this to learn full-stack web development with PHP and MySQL. It runs on a local server and is not meant for production use.
 
+> 🔁 **Next step:** I started rebuilding this store in Laravel: [grocery-store-laravel](https://github.com/Ak11-khan/grocery-store-laravel).
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
